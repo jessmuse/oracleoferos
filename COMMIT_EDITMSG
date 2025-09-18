@@ -1,0 +1,8 @@
+Add more Patreon audio options to the crystal ball
+
+Update client/src/components/CrystalBall.tsx to include a new list of Patreon audio posts, expanding the available options for the mystical crystal ball app.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 6e0ef6aa-114e-4852-8a3c-bf5f336b91ae
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/68946495-5867-4c31-a3ee-d7eff482ce58/6e0ef6aa-114e-4852-8a3c-bf5f336b91ae/grlTS8W
